@@ -30,3 +30,6 @@ docs/source_readme.txt
 ~$*
 .~*
 *.twbr
+
+# Tableau Hyper logs
+hyperd.log
