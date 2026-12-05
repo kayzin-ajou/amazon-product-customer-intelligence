@@ -141,7 +141,7 @@ def test_application_loading():
     assert not at.exception
 
     assert at.title[0].value == (
-        "Product & Customer Overview"
+        "Amazon Product & Customer Intelligence"
     )
 
     assert at.metric[0].value == "708,088"
@@ -152,7 +152,7 @@ def test_application_loading():
     [
         (
             "Overview",
-            "Product & Customer Overview"
+            "Amazon Product & Customer Intelligence"
         ),
         (
             "Product Intelligence",

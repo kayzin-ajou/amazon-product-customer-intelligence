@@ -35,13 +35,15 @@ PAGES = [
     "Methodology"
 ]
 
-st.sidebar.title("Amazon Product Intelligence")
+st.sidebar.title("Amazon Analytics")
 
 page = st.sidebar.radio(
     "Navigation",
     PAGES,
     key="navigation"
 )
+
+category_slot = st.sidebar.empty()
 
 st.sidebar.divider()
 
@@ -55,7 +57,7 @@ st.sidebar.caption("Observation period unverified")
 st.sidebar.divider()
 
 tableau_url = os.getenv("TABLEAU_URL", "")
-github_url = os.getenv("GITHUB_URL", "")
+github_url = os.getenv("GITHUB_URL", "https://github.com/kayzin-ajou/amazon-product-customer-intelligence")
 
 if tableau_url:
     st.sidebar.markdown(
@@ -102,7 +104,7 @@ categories = [
 
 def select_category():
 
-    return st.selectbox(
+    return category_slot.selectbox(
         "Category",
         categories,
         key="category_filter"
@@ -182,7 +184,8 @@ def download(frame, filename):
 
 if page == "Overview":
 
-    st.title("Product & Customer Overview")
+    st.title("Amazon Product & Customer Intelligence")
+    st.caption("Product & Customer Overview")
 
     category = select_category()
 

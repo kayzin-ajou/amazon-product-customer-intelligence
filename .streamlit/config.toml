@@ -1,4 +1,7 @@
+
+
 [theme]
+base = "light"
 primaryColor = "#E88700"
 backgroundColor = "#FFFFFF"
 secondaryBackgroundColor = "#F5F7FA"
