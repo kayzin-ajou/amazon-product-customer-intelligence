@@ -1,0 +1,21 @@
+category,metadata_group,products,questions,avg_questions_per_product,median_questions_per_product,product_share_pct
+Traditional Laptops,Bullet points only,6935,188848,27.23,6.0,0.3513
+Traditional Laptops,Description only,486,2963,6.1,2.0,0.0246
+Traditional Laptops,Both fields present,11496,95423,8.3,2.0,0.5822999999999999
+Traditional Laptops,Both fields missing,825,4662,5.65,2.0,0.0418
+Headsets,Both fields present,2459,25835,10.51,3.0,0.5254
+Headsets,Description only,91,538,5.91,1.0,0.0194
+Headsets,Both fields missing,595,4987,8.38,3.0,0.12710000000000002
+Headsets,Bullet points only,1535,62365,40.63,9.0,0.32799999999999996
+Routers,Bullet points only,1132,60018,53.02,8.0,0.45520000000000005
+Routers,Both fields missing,121,714,5.9,2.0,0.0487
+Routers,Both fields present,1139,23290,20.45,3.0,0.45799999999999996
+Routers,Description only,95,439,4.62,2.0,0.0382
+Monitors,Bullet points only,3008,128396,42.68,11.0,0.4816
+Monitors,Both fields missing,289,2886,9.99,4.0,0.0463
+Monitors,Both fields present,2778,38382,13.82,4.0,0.4448
+Monitors,Description only,171,865,5.06,2.0,0.0274
+Keyboards,Both fields present,3507,30217,8.62,2.0,0.6168
+Keyboards,Both fields missing,508,2799,5.51,2.0,0.08929999999999999
+Keyboards,Description only,197,648,3.29,1.0,0.0346
+Keyboards,Bullet points only,1474,33813,22.94,5.0,0.25920000000000004

@@ -1,0 +1,36 @@
+category,topic,question_count,question_share_pct,keyword_present,no_keyword_match,no_metadata,no_keyword_match_pct
+Headsets,Compatibility,26015,0.277567,16011,8440,1564,0.34518
+Headsets,Connectivity,9066,0.09673,5274,3402,390,0.39211599999999996
+Headsets,Dimensions & Fit,2311,0.024657,1073,1138,100,0.514699
+Headsets,Setup & Installation,1422,0.015172000000000001,768,553,101,0.418622
+Headsets,Power & Battery,2046,0.02183,805,1181,60,0.5946629999999999
+Headsets,Performance & Specifications,641,0.006839,296,325,20,0.523349
+Headsets,Warranty & Support,2011,0.021456,328,1620,63,0.831622
+Keyboards,Compatibility,19144,0.283711,14567,3800,777,0.206893
+Keyboards,Connectivity,7098,0.10519099999999999,5783,1026,289,0.150683
+Keyboards,Dimensions & Fit,4100,0.060761,1811,2032,257,0.528754
+Keyboards,Setup & Installation,1283,0.019014,433,788,62,0.645373
+Keyboards,Power & Battery,2337,0.034634,1630,596,111,0.267745
+Keyboards,Performance & Specifications,287,0.004253,91,187,9,0.672662
+Keyboards,Warranty & Support,909,0.013471,273,606,30,0.6894199999999999
+Monitors,Compatibility,20950,0.12285399999999999,9544,11188,218,0.539649
+Monitors,Connectivity,20665,0.121182,14318,6098,249,0.298687
+Monitors,Dimensions & Fit,7987,0.046837,3323,4606,58,0.580906
+Monitors,Setup & Installation,3529,0.020695,1032,2429,68,0.70182
+Monitors,Power & Battery,6411,0.037595,3600,2573,238,0.416815
+Monitors,Performance & Specifications,6995,0.04102,4984,1961,50,0.28236100000000003
+Monitors,Warranty & Support,3127,0.018337000000000003,580,2449,98,0.808518
+Routers,Compatibility,12696,0.150318,6178,6428,90,0.509916
+Routers,Connectivity,18525,0.219332,17857,565,103,0.030670000000000003
+Routers,Dimensions & Fit,1503,0.017795000000000002,661,820,22,0.5536800000000001
+Routers,Setup & Installation,4719,0.055872000000000005,2047,2625,47,0.561858
+Routers,Power & Battery,1646,0.019488000000000002,400,1224,22,0.753695
+Routers,Performance & Specifications,3372,0.039924,2655,686,31,0.205328
+Routers,Warranty & Support,885,0.010478000000000001,174,699,12,0.800687
+Traditional Laptops,Compatibility,21040,0.07208,13632,7055,353,0.341035
+Traditional Laptops,Connectivity,24187,0.08286199999999999,12787,10915,485,0.46051000000000003
+Traditional Laptops,Dimensions & Fit,4983,0.017071,1305,3578,100,0.7327460000000001
+Traditional Laptops,Setup & Installation,6189,0.021203,781,5344,64,0.87249
+Traditional Laptops,Power & Battery,18657,0.063917,7762,10564,331,0.576449
+Traditional Laptops,Performance & Specifications,27562,0.094424,24639,2488,435,0.09171699999999999
+Traditional Laptops,Warranty & Support,11143,0.038175,1273,9689,181,0.8838720000000001
