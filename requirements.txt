@@ -1,0 +1,16 @@
+duckdb
+pandas
+numpy
+pyarrow
+ijson
+matplotlib
+seaborn
+scipy
+scikit-learn
+plotly
+jupyterlab
+ipykernel
+xlsxwriter
+openpyxl
+streamlit
+pytest
