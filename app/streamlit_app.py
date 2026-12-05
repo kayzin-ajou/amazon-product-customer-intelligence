@@ -56,7 +56,7 @@ st.sidebar.caption("Observation period unverified")
 
 st.sidebar.divider()
 
-tableau_url = os.getenv("TABLEAU_URL", "")
+tableau_url = os.getenv("TABLEAU_URL", "https://public.tableau.com/app/profile/kay.zin1529/viz/amazon_product_customer_intelligence/CustomerNeedsReviewStrategy")
 github_url = os.getenv("GITHUB_URL", "https://github.com/kayzin-ajou/amazon-product-customer-intelligence")
 
 if tableau_url:

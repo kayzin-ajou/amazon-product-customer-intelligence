@@ -4,6 +4,11 @@ An end-to-end data analytics project analyzing customer
 information needs, product metadata, answer activity,
 and content review priorities using Amazon-PQA.
 
+## Live Dashboards
+
+- [Streamlit Application](https://amazon-kz.streamlit.app)
+- [Tableau Dashboard](https://public.tableau.com/app/profile/kay.zin1529/viz/amazon_product_customer_intelligence/CustomerNeedsReviewStrategy)
+
 ## Project Overview
 
 - 708,088 customer question records
@@ -92,7 +97,7 @@ The local workbook contains 14 worksheets and 3 dashboards.
 The application uses aggregated analytical outputs
 rather than raw customer records.
 
-Public deployment: Pending data usage review.
+Live application: https://amazon-kz.streamlit.app
 
 ## Project Structure
 
